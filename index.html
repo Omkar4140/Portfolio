@@ -4,13 +4,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Omkar Lokhande | AI/ML Engineer</title>
+  <title>Omkar Lokhande — AI/ML Engineer</title>
   <meta name="description"
-    content="AI/ML Engineer specialising in Voice AI, RAG pipelines, and multi-agent automation. Building intelligent systems that scale." />
+    content="AI/ML Engineer specializing in real-time Voice AI, hybrid RAG pipelines, and autonomous agent systems." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -20,8 +20,8 @@
   <!-- ═══════════════════ NAV ═══════════════════ -->
   <nav class="nav" id="navbar">
     <div class="nav__inner container">
-      <a class="nav__logo" href="#home">OL<span class="accent">.</span></a>
-      <ul class="nav__links">
+      <a class="nav__logo" href="#home">OL<span class="signal">.</span></a>
+      <ul class="nav__links" id="navLinks">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
@@ -30,103 +30,116 @@
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <a class="btn btn--outline nav__cta" href="mailto:omkar.lokhande4140@gmail.com">Hire Me</a>
-      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
+      <a class="btn btn--nav nav__cta" href="mailto:omkar.lokhande4140@gmail.com">
+        Contact
+        <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7 17 17 7M7 7h10v10" />
+        </svg>
+      </a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
       </button>
     </div>
   </nav>
 
   <!-- ═══════════════════ HERO ═══════════════════ -->
   <section class="hero" id="home">
-    <div class="hero__glow hero__glow--1"></div>
-    <div class="hero__glow hero__glow--2"></div>
+    <div class="hero__grid-bg" aria-hidden="true"></div>
+    <div class="hero__vignette" aria-hidden="true"></div>
     <div class="container hero__inner">
       <div class="hero__text">
-        <div class="hero__tag">
-          <span class="dot pulse"></span>
-          Available for opportunities
+        <div class="hero__status">
+          <span class="status-dot"></span>
+          <span>Open to AI / ML Engineering Roles</span>
         </div>
-        <h1 class="hero__name">Omkar<br><span class="accent">Lokhande</span></h1>
-        <p class="hero__title">AI / ML Engineer</p>
+        <h1 class="hero__name">Omkar<br>Lokhande<span class="signal">.</span></h1>
+        <p class="hero__role">AI / ML Engineer <span class="mono-sep">/</span> Mumbai, India</p>
         <p class="hero__sub">
-          Building real-time <strong>Voice AI agents</strong>, <strong>RAG pipelines</strong>, and
-          <strong>multi-agent systems</strong> — from research to production on AWS.
+          Designing and shipping real-time <strong>Voice AI agents</strong>, <strong>hybrid RAG pipelines</strong>, and
+          <strong>autonomous multi-agent systems</strong> built for production reliability and low latency.
         </p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="#projects">View My Work</a>
-          <a class="btn btn--ghost" href="https://drive.google.com/file/d/1rFw4qrEJ6Wq270mAMv8f-h6Mq_p22qXF/view?usp=sharing" target="_blank" rel="noopener">View Resume</a>
-          <a class="btn btn--ghost" href="#contact">Get In Touch</a>
+          <a class="btn btn--primary" href="#projects">
+            View Selected Work
+            <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a class="btn btn--outline" href="https://drive.google.com/file/d/1rFw4qrEJ6Wq270mAMv8f-h6Mq_p22qXF/view?usp=sharing" target="_blank" rel="noopener">
+            Resume
+            <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10" />
+            </svg>
+          </a>
+          <a class="btn btn--ghost" href="#contact">Get in Touch</a>
         </div>
         <div class="hero__socials">
           <a href="https://www.linkedin.com/in/omkar-l" target="_blank" rel="noopener" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M19 3A2 2 0 0121 5V19A2 2 0 0119 21H5A2 2 0 013 19V5A2 2 0 015 3H19M18.5 18.5V13.2A3.26 3.26 0 0015.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0115.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 008.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 005.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" />
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
             </svg>
           </a>
           <a href="https://github.com/Omkar4140" target="_blank" rel="noopener" aria-label="GitHub">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M12 2A10 10 0 002 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z" />
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
             </svg>
           </a>
           <a href="https://x.com/Omkar4140" target="_blank" rel="noopener" aria-label="X">
-            <svg viewBox="0 0 24 24" fill="currentColor">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
             </svg>
           </a>
           <a href="https://www.instagram.com/lokhande_4141" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" fill="currentColor">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
             </svg>
           </a>
           <a href="mailto:omkar.lokhande4140@gmail.com" aria-label="Email">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
             </svg>
           </a>
         </div>
       </div>
-      <div class="hero__image-wrap">
-        <div class="hero__image-frame">
-          <img src="static/profile.jpg" alt="Omkar Lokhande" class="hero__photo" />
-          <div class="hero__badge hero__badge--top">
-            <span class="badge-number">1 yr</span>
-            <span class="badge-label">Production<br>Experience</span>
-          </div>
-          <div class="hero__badge hero__badge--bottom">
-            <span class="badge-number">9.27</span>
-            <span class="badge-label">M.Sc. AI<br>CGPA</span>
+
+      <div class="hero__media">
+        <div class="portrait-frame">
+          <img src="static/profile.jpg" alt="Portrait of Omkar Lokhande" class="hero__photo" />
+          <div class="portrait-meta">
+            <div class="portrait-meta__item">
+              <span class="portrait-meta__val">1 yr</span>
+              <span class="portrait-meta__lbl">Production AI</span>
+            </div>
+            <div class="portrait-meta__divider"></div>
+            <div class="portrait-meta__item">
+              <span class="portrait-meta__val">9.27</span>
+              <span class="portrait-meta__lbl">M.Sc. AI CGPA</span>
+            </div>
           </div>
         </div>
       </div>
     </div>
-    <div class="hero__scroll">
-      <span>Scroll</span>
-      <div class="scroll-line"></div>
-    </div>
   </section>
 
   <!-- ═══════════════════ STATS ═══════════════════ -->
-  <section class="stats">
-    <div class="container stats__grid">
-      <div class="stat-card">
-        <div class="stat-card__num">15<span class="accent">+</span></div>
-        <div class="stat-card__label">n8n Automation Workflows</div>
+  <section class="stats" aria-label="Key highlights">
+    <div class="container stats__row">
+      <div class="stat-item reveal">
+        <div class="stat-item__num">15<span class="signal">+</span></div>
+        <div class="stat-item__label">n8n Automation Workflows</div>
       </div>
-      <div class="stat-card">
-        <div class="stat-card__num">6<span class="accent">+</span></div>
-        <div class="stat-card__label">Client Accounts Served</div>
+      <div class="stat-item reveal">
+        <div class="stat-item__num">6<span class="signal">+</span></div>
+        <div class="stat-item__label">Client Accounts Served</div>
       </div>
-      <div class="stat-card">
-        <div class="stat-card__num">3.5s<span class="accent">→</span>1s</div>
-        <div class="stat-card__label">Voice Latency Optimised</div>
+      <div class="stat-item reveal">
+        <div class="stat-item__num">3.5s<span class="signal">→</span>1.0s</div>
+        <div class="stat-item__label">Voice Response Latency</div>
       </div>
-      <div class="stat-card">
-        <div class="stat-card__num">9.27</div>
-        <div class="stat-card__label">M.Sc. AI CGPA</div>
+      <div class="stat-item reveal">
+        <div class="stat-item__num">9.27</div>
+        <div class="stat-item__label">M.Sc. AI CGPA</div>
       </div>
     </div>
   </section>
@@ -135,66 +148,70 @@
   <section class="about section" id="about">
     <div class="container about__inner">
       <div class="about__left reveal">
-        <div class="section-tag">[ About Me ]</div>
-        <h2 class="section-heading">From Data to <span class="accent">Real-World Impact</span></h2>
+        <div class="section-index">[ 01 / About ]</div>
+        <h2 class="section-heading">From research prototypes to <span class="heading-accent">production systems.</span></h2>
         <p>
           I'm an AI/ML Engineer with an M.Sc. in Artificial Intelligence (CGPA 9.27) and 1 year of production experience
-          at <strong>Axia Data Technologies LLP</strong>. I specialise in building systems that make LLMs usable in
-          the real world — fast, multilingual, and reliable.
+          at <strong>Axia Data Technologies LLP</strong>. I focus on turning language and speech models into fast,
+          multilingual, dependable software.
         </p>
         <p>
-          My work spans real-time <strong>Voice AI agents</strong> (LiveKit + AWS), <strong>hybrid RAG
-            pipelines</strong>
-          (FAISS + BM25 + ONNX reranking), and <strong>n8n automation workflows</strong> integrating Salesforce,
-          LinkedIn, and Google Workspace for 6+ clients.
+          My work spans real-time <strong>Voice AI agents</strong> (LiveKit WebRTC, Sarvam AI, AWS EC2),
+          <strong>hybrid RAG pipelines</strong> (FAISS, BM25, ONNX reranking), and <strong>n8n automation workflows</strong>
+          integrating Salesforce, LinkedIn, and Google Workspace across 6+ client accounts.
         </p>
         <p>
-          I'm passionate about cutting latency, reducing cost, and shipping AI products that actually work in
-          production.
+          I care about measurable engineering — cutting latency, tightening evaluation gates, keeping cloud spend near
+          zero on MVPs, and shipping tools people can actually rely on.
         </p>
         <div class="about__links">
-          <a class="btn btn--primary" href="mailto:omkar.lokhande4140@gmail.com">Let's Connect</a>
-          <a class="btn btn--ghost" href="https://drive.google.com/file/d/1rFw4qrEJ6Wq270mAMv8f-h6Mq_p22qXF/view?usp=sharing" target="_blank" rel="noopener">View Resume</a>
-          <a class="btn btn--ghost" href="tel:+918879695702">+91-8879695702</a>
+          <a class="btn btn--primary" href="mailto:omkar.lokhande4140@gmail.com">Start a Conversation</a>
+          <a class="btn btn--outline" href="https://drive.google.com/file/d/1rFw4qrEJ6Wq270mAMv8f-h6Mq_p22qXF/view?usp=sharing" target="_blank" rel="noopener">
+            View Resume
+            <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10" />
+            </svg>
+          </a>
         </div>
       </div>
+
       <div class="about__right reveal">
-        <div class="about__info-card">
-          <div class="info-row">
-            <span class="info-label">Location</span>
-            <span>Mumbai, India 🇮🇳</span>
+        <div class="spec-sheet">
+          <div class="spec-row">
+            <span class="spec-label">Location</span>
+            <span class="spec-value">Mumbai, India</span>
           </div>
-          <div class="info-row">
-            <span class="info-label">Email</span>
-            <a href="mailto:omkar.lokhande4140@gmail.com">omkar.lokhande4140@gmail.com</a>
+          <div class="spec-row">
+            <span class="spec-label">Email</span>
+            <a class="spec-link" href="mailto:omkar.lokhande4140@gmail.com">omkar.lokhande4140@gmail.com</a>
           </div>
-          <div class="info-row">
-            <span class="info-label">Phone</span>
-            <a href="tel:+918879695702">+91-8879695702</a>
+          <div class="spec-row">
+            <span class="spec-label">Phone</span>
+            <a class="spec-link" href="tel:+918879695702">+91-8879695702</a>
           </div>
-          <div class="info-row">
-            <span class="info-label">LinkedIn</span>
-            <a href="https://www.linkedin.com/in/omkar-l" target="_blank" rel="noopener">linkedin.com/in/omkar-l</a>
+          <div class="spec-row">
+            <span class="spec-label">LinkedIn</span>
+            <a class="spec-link" href="https://www.linkedin.com/in/omkar-l" target="_blank" rel="noopener">linkedin.com/in/omkar-l</a>
           </div>
-          <div class="info-row">
-            <span class="info-label">GitHub</span>
-            <a href="https://github.com/Omkar4140" target="_blank" rel="noopener">github.com/Omkar4140</a>
+          <div class="spec-row">
+            <span class="spec-label">GitHub</span>
+            <a class="spec-link" href="https://github.com/Omkar4140" target="_blank" rel="noopener">github.com/Omkar4140</a>
           </div>
-          <div class="info-row">
-            <span class="info-label">X</span>
-            <a href="https://x.com/Omkar4140" target="_blank" rel="noopener">x.com/Omkar4140</a>
+          <div class="spec-row">
+            <span class="spec-label">X</span>
+            <a class="spec-link" href="https://x.com/Omkar4140" target="_blank" rel="noopener">@Omkar4140</a>
           </div>
-          <div class="info-row">
-            <span class="info-label">Instagram</span>
-            <a href="https://www.instagram.com/lokhande_4141" target="_blank" rel="noopener">@lokhande_4141</a>
+          <div class="spec-row">
+            <span class="spec-label">Instagram</span>
+            <a class="spec-link" href="https://www.instagram.com/lokhande_4141" target="_blank" rel="noopener">@lokhande_4141</a>
           </div>
-          <div class="info-row">
-            <span class="info-label">Resume</span>
-            <a href="https://drive.google.com/file/d/1rFw4qrEJ6Wq270mAMv8f-h6Mq_p22qXF/view?usp=sharing" target="_blank" rel="noopener">View on Google Drive →</a>
+          <div class="spec-row">
+            <span class="spec-label">Resume</span>
+            <a class="spec-link" href="https://drive.google.com/file/d/1rFw4qrEJ6Wq270mAMv8f-h6Mq_p22qXF/view?usp=sharing" target="_blank" rel="noopener">Google Drive ↗</a>
           </div>
-          <div class="info-row">
-            <span class="info-label">Status</span>
-            <span class="status-badge"><span class="dot pulse"></span>Open to Opportunities</span>
+          <div class="spec-row">
+            <span class="spec-label">Status</span>
+            <span class="status-inline"><span class="status-dot"></span>Open to Opportunities</span>
           </div>
         </div>
       </div>
@@ -204,62 +221,103 @@
   <!-- ═══════════════════ SKILLS ═══════════════════ -->
   <section class="skills section" id="skills">
     <div class="container">
-      <div class="section-header reveal">
-        <div class="section-tag">[ Technical Skills ]</div>
-        <h2 class="section-heading">My <span class="accent">Tech Stack</span></h2>
+      <div class="section-header section-header--left reveal">
+        <div class="section-index">[ 02 / Capabilities ]</div>
+        <h2 class="section-heading">Technical Stack</h2>
       </div>
 
-      <div class="skills__grid">
-        <div class="skill-group reveal">
-          <div class="skill-group__icon">🐍</div>
-          <h3 class="skill-group__title">Programming & Tools</h3>
-          <div class="skill-tags">
-            <span>Python</span><span>FastAPI</span><span>NumPy</span>
-            <span>Pandas</span><span>SQL</span><span>Git</span>
-            <span>Docker</span><span>Streamlit</span><span>Gradio</span>
+      <div class="skills__bento">
+        <article class="skill-card skill-card--wide reveal">
+          <div class="skill-card__head">
+            <div class="icon-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <span class="card-index">01</span>
           </div>
-        </div>
-
-        <div class="skill-group reveal">
-          <div class="skill-group__icon">🤖</div>
-          <h3 class="skill-group__title">GenAI & RAG</h3>
-          <div class="skill-tags">
+          <h3 class="skill-card__title">GenAI &amp; RAG</h3>
+          <div class="tag-list">
             <span>LLMs</span><span>LangChain</span><span>CrewAI</span>
             <span>OpenAI API</span><span>Groq API</span><span>FAISS</span>
             <span>BM25</span><span>ONNX Runtime</span><span>Embeddings</span>
             <span>Prompt Engineering</span><span>Agentic AI</span>
           </div>
-        </div>
+        </article>
 
-        <div class="skill-group reveal">
-          <div class="skill-group__icon">⚙️</div>
-          <h3 class="skill-group__title">Automation & Scraping</h3>
-          <div class="skill-tags">
-            <span>n8n</span><span>Make</span><span>VAPI</span>
-            <span>BrowserUse</span><span>Firecrawl</span><span>Crawl4AI</span>
-            <span>Apify</span><span>Webhooks</span>
+        <article class="skill-card skill-card--wide reveal">
+          <div class="skill-card__head">
+            <div class="icon-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8" />
+              </svg>
+            </div>
+            <span class="card-index">02</span>
           </div>
-        </div>
-
-        <div class="skill-group reveal">
-          <div class="skill-group__icon">🎙️</div>
-          <h3 class="skill-group__title">Voice AI & Cloud</h3>
-          <div class="skill-tags">
+          <h3 class="skill-card__title">Voice AI &amp; Cloud</h3>
+          <div class="tag-list">
             <span>LiveKit WebRTC</span><span>Sarvam AI STT/TTS</span>
             <span>Silero VAD</span><span>Deepgram</span>
             <span>AWS EC2</span><span>Docker Compose</span>
           </div>
-        </div>
+        </article>
 
-        <div class="skill-group reveal">
-          <div class="skill-group__icon">🧠</div>
-          <h3 class="skill-group__title">ML & Computer Vision</h3>
-          <div class="skill-tags">
+        <article class="skill-card reveal">
+          <div class="skill-card__head">
+            <div class="icon-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="4 17 10 11 4 5" />
+                <line x1="12" x2="20" y1="19" y2="19" />
+              </svg>
+            </div>
+            <span class="card-index">03</span>
+          </div>
+          <h3 class="skill-card__title">Programming &amp; Tools</h3>
+          <div class="tag-list">
+            <span>Python</span><span>FastAPI</span><span>NumPy</span>
+            <span>Pandas</span><span>SQL</span><span>Git</span>
+            <span>Docker</span><span>Streamlit</span><span>Gradio</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card__head">
+            <div class="icon-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="8" height="8" x="3" y="3" rx="2" />
+                <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+                <rect width="8" height="8" x="13" y="13" rx="2" />
+              </svg>
+            </div>
+            <span class="card-index">04</span>
+          </div>
+          <h3 class="skill-card__title">Automation &amp; Scraping</h3>
+          <div class="tag-list">
+            <span>n8n</span><span>Make</span><span>VAPI</span>
+            <span>BrowserUse</span><span>Firecrawl</span><span>Crawl4AI</span>
+            <span>Apify</span><span>Webhooks</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card__head">
+            <div class="icon-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <span class="card-index">05</span>
+          </div>
+          <h3 class="skill-card__title">ML &amp; Computer Vision</h3>
+          <div class="tag-list">
             <span>PyTorch</span><span>Scikit-learn</span><span>NLP</span>
             <span>YOLOv8</span><span>OpenCV</span><span>EasyOCR</span>
             <span>Model Evaluation</span>
           </div>
-        </div>
+        </article>
       </div>
     </div>
   </section>
@@ -267,61 +325,55 @@
   <!-- ═══════════════════ EXPERIENCE ═══════════════════ -->
   <section class="experience section" id="experience">
     <div class="container">
-      <div class="section-header reveal">
-        <div class="section-tag">[ Work Experience ]</div>
-        <h2 class="section-heading">Career <span class="accent">Journey</span></h2>
+      <div class="section-header section-header--left reveal">
+        <div class="section-index">[ 03 / Experience ]</div>
+        <h2 class="section-heading">Career History</h2>
       </div>
 
       <div class="timeline">
-        <!-- Job 1 -->
-        <div class="timeline__item reveal">
-          <div class="timeline__dot"></div>
+        <article class="timeline__item reveal">
+          <div class="timeline__marker" aria-hidden="true"></div>
           <div class="timeline__card">
             <div class="timeline__meta">
               <span class="timeline__company">Axia Data Technologies LLP</span>
               <span class="timeline__period">Apr 2025 – Apr 2026</span>
             </div>
             <h3 class="timeline__role">Junior AI Engineer</h3>
-            <ul class="timeline__bullets">
+            <ul class="clean-bullets">
               <li>Built a <strong>multilingual real-time Voice AI assistant</strong> using LiveKit WebRTC, Silero VAD,
-                Sarvam AI STT/TTS, and GPT-4o-mini; deployed on AWS EC2 via Docker Compose across 2 client deployments.
-              </li>
-              <li>Reduced voice response latency from <strong>~3.5 s → ~1.0 s</strong> via Helsinki-NLP ONNX translation
-                (800 ms → 150 ms), pre-computed embedding caches, and speculative caching on STT interim transcripts.
-              </li>
+                Sarvam AI STT/TTS, and GPT-4o-mini; deployed on AWS EC2 via Docker Compose across 2 client deployments.</li>
+              <li>Reduced voice response latency from <strong>~3.5 s to ~1.0 s</strong> via Helsinki-NLP ONNX translation
+                (800 ms → 150 ms), pre-computed embedding caches, and speculative caching on STT interim transcripts.</li>
               <li>Implemented <strong>hybrid FAISS + BM25</strong> retrieval with Reciprocal Rank Fusion, MMR
-                diversification, and ONNX Cross-Encoder reranking; ingestion for PDF, DOCX, TXT, CSV.</li>
+                diversification, and ONNX Cross-Encoder reranking with ingestion for PDF, DOCX, TXT, and CSV.</li>
               <li>Designed <strong>15+ n8n workflows</strong> — AI use-case extraction, Salesforce lead recommendations,
-                LinkedIn post generation, web Q&A, candidate intake — across 6+ clients.</li>
+                LinkedIn post generation, web Q&amp;A, and candidate intake — across 6+ client accounts.</li>
               <li>Built web-scraping pipelines (BrowserUse, Crawl4AI, Firecrawl), CrewAI multi-agent POCs, and a VAPI
                 voice pre-screening assistant with automated resume parsing.</li>
             </ul>
-            <div class="timeline__tags">
-              <span>LiveKit</span><span>AWS
-                EC2</span><span>LangChain</span><span>n8n</span><span>FAISS</span><span>ONNX</span>
+            <div class="tag-list tag-list--subtle">
+              <span>LiveKit</span><span>AWS EC2</span><span>LangChain</span><span>n8n</span><span>FAISS</span><span>ONNX</span>
             </div>
           </div>
-        </div>
+        </article>
 
-        <!-- Job 2 -->
-        <div class="timeline__item reveal">
-          <div class="timeline__dot"></div>
+        <article class="timeline__item reveal">
+          <div class="timeline__marker" aria-hidden="true"></div>
           <div class="timeline__card">
             <div class="timeline__meta">
-              <span class="timeline__company">Codsoft & CognoRise Infotech (Remote)</span>
+              <span class="timeline__company">Codsoft &amp; CognoRise Infotech · Remote</span>
               <span class="timeline__period">Mar 2024 – May 2024</span>
             </div>
             <h3 class="timeline__role">Machine Learning Intern</h3>
-            <ul class="timeline__bullets">
+            <ul class="clean-bullets">
               <li>Built and evaluated supervised ML models for <strong>spam detection, fraud detection</strong> (SMOTE,
-                PR-AUC), movie genre classification, house price prediction, and cancer detection (recall-prioritised).
-              </li>
+                PR-AUC), movie genre classification, house price prediction, and cancer detection (recall-prioritized).</li>
             </ul>
-            <div class="timeline__tags">
-              <span>Python</span><span>Scikit-learn</span><span>SMOTE</span><span>EDA</span>
+            <div class="tag-list tag-list--subtle">
+              <span>Python</span><span>Scikit-learn</span><span>SMOTE</span><span>Model Evaluation</span>
             </div>
           </div>
-        </div>
+        </article>
       </div>
     </div>
   </section>
@@ -329,60 +381,111 @@
   <!-- ═══════════════════ HACKATHONS ═══════════════════ -->
   <section class="hackathons section" id="hackathons">
     <div class="container">
-      <div class="section-header reveal">
-        <div class="section-tag">[ Hackathons &amp; Recognition ]</div>
-        <h2 class="section-heading">Recent <span class="accent">Hackathons</span></h2>
-        <p>Shipping voice-first products and autonomous AI agents under real-world hackathon constraints.</p>
+      <div class="section-header section-header--left reveal">
+        <div class="section-index">[ 04 / Hackathons ]</div>
+        <h2 class="section-heading">Hackathons &amp; Recognition</h2>
+        <p class="section-lead">Autonomous agent pipelines and voice-first products shipped under real hackathon constraints.</p>
       </div>
 
       <div class="hackathons__grid">
+        <!-- 1st: Tech Debt Night Crew -->
         <article class="hackathon-card reveal">
           <div class="hackathon-card__top">
-            <span class="hackathon-card__badge hackathon-card__badge--gold">🏆 Finalist · Top ~500 Teams</span>
-            <span class="hackathon-card__event">Scaler × Wispr Flow · Build for Bharat</span>
-          </div>
-          <h3 class="hackathon-card__title">India Runs on Voice — BolBill</h3>
-          <p class="hackathon-card__desc">Selected among ~500 finalist teams for the in-person Bangalore finale. Built
-            together with Dinesh S. to help kirana owners bill, track stock, and manage udhaar entirely by voice in
-            Hindi, Marathi, or Hinglish — no typing or API keys required to run.</p>
-          <div class="hackathon-card__stats">
-            <div class="mini-stat"><strong>~500</strong><span>Finalist Teams</span></div>
-            <div class="mini-stat"><strong>150+</strong><span>Automated Tests</span></div>
-            <div class="mini-stat"><strong>3</strong><span>Hindi, Marathi &amp; Hinglish</span></div>
-          </div>
-          <ul class="hackathon-card__bullets">
-            <li>Custom rule-based Hindi/Marathi parser at the core with browser Speech API, Wispr Flow dictation, and optional Sarvam AI / Groq upgrades.</li>
-            <li>Hands-free corrections (<em>&ldquo;nahi, teen kilo&rdquo;</em>, <em>&ldquo;tel hata do&rdquo;</em>), auto stock updates, WhatsApp receipt link with Save-as-PDF, and udhaar tracking.</li>
-          </ul>
-          <div class="project-card__actions">
-            <a class="project-card__live" href="https://lnkd.in/p/dMdd3skj" target="_blank" rel="noopener">Read Post on LinkedIn →</a>
-            <a class="project-card__live project-card__live--muted" href="https://bol-bill-five.vercel.app" target="_blank" rel="noopener">Live App →</a>
-            <a class="project-card__live project-card__live--muted" href="https://github.com/Omkar4140/BolBill" target="_blank" rel="noopener">GitHub →</a>
-          </div>
-        </article>
-
-        <article class="hackathon-card reveal">
-          <div class="hackathon-card__top">
-            <span class="hackathon-card__badge">🌙 Autonomous AI Agents</span>
+            <div class="hackathon-card__badge-row">
+              <span class="pill">
+                <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="18" cy="18" r="3" />
+                  <circle cx="6" cy="6" r="3" />
+                  <path d="M13 6h3a2 2 0 0 1 2 2v7M6 9v12" />
+                </svg>
+                Autonomous AI Agents
+              </span>
+              <span class="card-index">01</span>
+            </div>
             <span class="hackathon-card__event">WeMakeDevs Night Shift Hackathon</span>
           </div>
           <h3 class="hackathon-card__title">Tech Debt Night Crew</h3>
-          <p class="hackathon-card__desc">Built an autonomous overnight agent crew that picks up open SonarQube
-            issues and lets <strong>Tirion</strong> (running <code>qwen2.5:7b</code> locally via Ollama), orchestrated
-            by <strong>Omega</strong>, propose minimal single-line fixes in fail-on-ask mode.</p>
-          <div class="hackathon-card__stats">
+          <p class="hackathon-card__desc">
+            Autonomous overnight agent crew that picks up open SonarQube issues and lets <strong>Tirion</strong>
+            (running <code>qwen2.5:7b</code> locally via Ollama), orchestrated by <strong>Omega</strong>, propose
+            minimal single-line fixes in fail-on-ask mode.
+          </p>
+          <div class="stat-strip stat-strip--3">
             <div class="mini-stat"><strong>12/12</strong><span>Issues Attempted</span></div>
             <div class="mini-stat"><strong>6 PRs</strong><span>Verified (#3–#8)</span></div>
             <div class="mini-stat"><strong>31/31</strong><span>Vitest Passing</span></div>
           </div>
-          <ul class="hackathon-card__bullets">
-            <li>Opens a PR only after tests and the SonarQube Quality Gate both pass — layered on top of already-merged PR #2.</li>
-            <li>Fixed real tech debt across two overnight runs, including a critical missing <code>.sort()</code> comparator fix.</li>
+          <ul class="clean-bullets clean-bullets--compact">
+            <li>Opens a PR only after Vitest and the SonarQube Quality Gate both pass — layered on top of already-merged PR #2.</li>
+            <li>Resolved real tech debt across two overnight runs, including a critical missing <code>.sort()</code> comparator fix.</li>
           </ul>
-          <div class="project-card__actions">
-            <a class="project-card__live" href="https://lnkd.in/p/dDVrp7P5" target="_blank" rel="noopener">Read Post on LinkedIn →</a>
-            <a class="project-card__live project-card__live--muted" href="https://youtu.be/SdeJSH79vIg?si=wVDyEfbaRwg9ZSnV" target="_blank" rel="noopener">Watch Demo →</a>
-            <a class="project-card__live project-card__live--muted" href="https://github.com/Omkar4140/WeMakeDev_demo" target="_blank" rel="noopener">GitHub →</a>
+          <div class="card-actions">
+            <a class="action-link action-link--primary" href="https://omkar4140.github.io/WeMakeDev_demo" target="_blank" rel="noopener">
+              Live Demo
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
+            <a class="action-link" href="https://youtu.be/SdeJSH79vIg?si=wVDyEfbaRwg9ZSnV" target="_blank" rel="noopener">
+              Video
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
+            <a class="action-link" href="https://lnkd.in/p/dDVrp7P5" target="_blank" rel="noopener">
+              LinkedIn Post
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
+            <a class="action-link" href="https://github.com/Omkar4140/WeMakeDev_demo" target="_blank" rel="noopener">
+              GitHub
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- 2nd: BolBill -->
+        <article class="hackathon-card hackathon-card--signal reveal">
+          <div class="hackathon-card__top">
+            <div class="hackathon-card__badge-row">
+              <span class="pill pill--signal">
+                <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+                Finalist · Top ~500 Teams
+              </span>
+              <span class="card-index">02</span>
+            </div>
+            <span class="hackathon-card__event">Scaler × Wispr Flow · Build for Bharat</span>
+          </div>
+          <h3 class="hackathon-card__title">India Runs on Voice — BolBill</h3>
+          <p class="hackathon-card__desc">
+            Selected among ~500 finalist teams for the in-person Bangalore finale. Built with Dinesh S. to help kirana
+            owners bill, track stock, and manage udhaar by voice in Hindi, Marathi, or Hinglish — no typing or API keys
+            required to start.
+          </p>
+          <div class="stat-strip stat-strip--3">
+            <div class="mini-stat"><strong>~500</strong><span>Finalist Teams</span></div>
+            <div class="mini-stat"><strong>150+</strong><span>Automated Tests</span></div>
+            <div class="mini-stat"><strong>3</strong><span>Hindi, Marathi &amp; Hinglish</span></div>
+          </div>
+          <ul class="clean-bullets clean-bullets--compact">
+            <li>Custom rule-based Hindi/Marathi parser with Web Speech API, Wispr Flow dictation, and optional Sarvam AI / Groq upgrades.</li>
+            <li>Voice corrections (<em>&ldquo;nahi, teen kilo&rdquo;</em>, <em>&ldquo;tel hata do&rdquo;</em>), automatic stock updates, WhatsApp receipt link with Save-as-PDF, and udhaar tracking.</li>
+          </ul>
+          <div class="card-actions">
+            <a class="action-link action-link--primary" href="https://bol-bill-five.vercel.app" target="_blank" rel="noopener">
+              Live App
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
+            <a class="action-link" href="https://youtu.be/cvRpTpBNhF8?si=IgvK7gF_7YbBW_Yi" target="_blank" rel="noopener">
+              Video
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
+            <a class="action-link" href="https://lnkd.in/p/dMdd3skj" target="_blank" rel="noopener">
+              LinkedIn Post
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
+            <a class="action-link" href="https://github.com/Omkar4140/BolBill" target="_blank" rel="noopener">
+              GitHub
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
           </div>
         </article>
       </div>
@@ -392,211 +495,309 @@
   <!-- ═══════════════════ PROJECTS ═══════════════════ -->
   <section class="projects section" id="projects">
     <div class="container">
-      <div class="section-header reveal">
-        <div class="section-tag">[ Portfolio ]</div>
-        <h2 class="section-heading">Projects I've <span class="accent">Built</span></h2>
+      <div class="section-header section-header--left reveal">
+        <div class="section-index">[ 05 / Selected Work ]</div>
+        <h2 class="section-heading">Projects</h2>
+        <p class="section-lead">Voice AI, autonomous agents, RAG systems, and computer vision built end-to-end.</p>
       </div>
 
       <div class="projects__grid">
 
-        <div class="project-card project-card--featured reveal">
+        <!-- 01 Featured: Hisaab -->
+        <article class="project-card project-card--featured reveal">
           <div class="project-card__header">
-            <div class="project-card__title-group">
-              <div class="project-card__icon">🗣️</div>
-              <span class="project-card__badge">Featured · Live · Phase 4 Evaluated</span>
+            <div class="project-card__identity">
+              <div class="icon-tile icon-tile--accent">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 10v3M6 6v11M10 3v18M14 8v7M18 5v13M22 10v3" />
+                </svg>
+              </div>
+              <span class="pill pill--signal">Featured · Live · Phase 4 Evaluated</span>
+              <span class="card-index">01</span>
             </div>
             <div class="project-card__links">
-              <a href="https://github.com/omkar-ai-02/Hisaab_app" target="_blank" rel="noopener" aria-label="GitHub">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-                  <path
-                    d="M12 2A10 10 0 002 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z" />
+              <a href="https://github.com/omkar-ai-02/Hisaab_app" target="_blank" rel="noopener" aria-label="Hisaab GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
                 </svg>
               </a>
-              <a href="https://hisaab-ai-omkar.vercel.app" target="_blank" rel="noopener" aria-label="Live demo">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-                  <path d="M14 3v2H7.828l9.9 9.9-1.414 1.414-9.9-9.9V13H4V3h10zm5 16H5v2h14v-2z" />
-                  <path d="M19 3h-5v2h3.586l-9.9 9.9 1.414 1.414 9.9-9.9V13h2V3z" />
+              <a href="https://hisaab-ai-omkar.vercel.app" target="_blank" rel="noopener" aria-label="Hisaab live demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10" />
                 </svg>
               </a>
             </div>
           </div>
-          <h3 class="project-card__title">Hisaab (हिसाब) — Voice-First Wage Ledger &amp; Rights Assistant</h3>
-          <p class="project-card__desc">Built for India's 450M informal workers — domestic helpers, construction
-            labourers, drivers, and street vendors. Lets users log wages, query dues, check minimum-wage rules &amp;
-            welfare schemes, and generate dispute notices entirely by voice in Hindi, Marathi, or Hinglish. Deployed
-            with a React PWA on Vercel, FastAPI on Render, LiveKit Cloud voice agent (RLS-enforced via user JWT — no
-            service key on the agent), and Supabase (<code>ap-south-1</code>, Postgres + <code>pgvector</code>) with
-            hard-gated draft/confirm SQL RPCs and cached greetings for ~₹0/mo MVP cost.</p>
-          <div class="project-card__metrics">
+          <h3 class="project-card__title project-card__title--lg">Hisaab (हिसाब) — Voice-First Wage Ledger &amp; Rights Assistant</h3>
+          <p class="project-card__desc">
+            Built for India's 450M informal workers — domestic helpers, construction labourers, drivers, and street
+            vendors. Lets users log wages, query dues, check minimum-wage rules &amp; welfare schemes, and generate
+            dispute notices entirely by voice in Hindi, Marathi, or Hinglish. Deployed with a React PWA on Vercel,
+            FastAPI on Render, LiveKit Cloud voice agent (RLS enforced via user JWT — no service key on the agent), and
+            Supabase (<code>ap-south-1</code>, Postgres + <code>pgvector</code>) with hard-gated draft/confirm SQL RPCs
+            and cached greetings for ~₹0/mo MVP cost.
+          </p>
+          <div class="stat-strip stat-strip--4">
             <div class="mini-stat"><strong>98% / 93%</strong><span>Tool / Field Acc (sarvam-105b, 54 utterances)</span></div>
             <div class="mini-stat"><strong>209ms</strong><span>p50 LLM Latency (374ms p95)</span></div>
             <div class="mini-stat"><strong>86% / 100%</strong><span>Scheme RAG Hit@1 / Hit@3 (N=40)</span></div>
             <div class="mini-stat"><strong>100%</strong><span>Rules (30/30) &amp; Refusal (5/5) · 5.63ms</span></div>
           </div>
-          <div class="project-card__tags">
+          <div class="tag-list tag-list--subtle">
             <span>LiveKit Cloud</span><span>Sarvam AI</span><span>FastAPI</span><span>React PWA</span><span>Supabase pgvector</span><span>Groq</span><span>Scheme RAG</span><span>Docker</span>
           </div>
-          <div class="project-card__actions">
-            <a class="project-card__live" href="https://hisaab-ai-omkar.vercel.app" target="_blank" rel="noopener">View Live Demo →</a>
-            <a class="project-card__live project-card__live--muted" href="https://github.com/omkar-ai-02/Hisaab_app" target="_blank" rel="noopener">GitHub Repo →</a>
+          <div class="card-actions">
+            <a class="action-link action-link--primary" href="https://hisaab-ai-omkar.vercel.app" target="_blank" rel="noopener">
+              Live Demo
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
+            <a class="action-link" href="https://github.com/omkar-ai-02/Hisaab_app" target="_blank" rel="noopener">
+              GitHub Repo
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
           </div>
-        </div>
+        </article>
 
-        <div class="project-card reveal">
+        <!-- 02 Tech Debt Night Crew (FIRST after featured) -->
+        <article class="project-card reveal">
           <div class="project-card__header">
-            <div class="project-card__title-group">
-              <div class="project-card__icon">🧾</div>
-              <span class="project-card__badge project-card__badge--gold">Finalist · ~500 Teams</span>
+            <div class="project-card__identity">
+              <div class="icon-tile">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="18" cy="18" r="3" />
+                  <circle cx="6" cy="6" r="3" />
+                  <path d="M13 6h3a2 2 0 0 1 2 2v7M6 9v12" />
+                </svg>
+              </div>
+              <span class="card-index">02</span>
             </div>
             <div class="project-card__links">
-              <a href="https://github.com/Omkar4140/BolBill" target="_blank" rel="noopener" aria-label="GitHub">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-                  <path
-                    d="M12 2A10 10 0 002 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z" />
+              <a href="https://github.com/Omkar4140/WeMakeDev_demo" target="_blank" rel="noopener" aria-label="Tech Debt Night Crew GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
                 </svg>
               </a>
-              <a href="https://bol-bill-five.vercel.app" target="_blank" rel="noopener" aria-label="Live demo">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-                  <path d="M14 3v2H7.828l9.9 9.9-1.414 1.414-9.9-9.9V13H4V3h10zm5 16H5v2h14v-2z" />
-                  <path d="M19 3h-5v2h3.586l-9.9 9.9 1.414 1.414 9.9-9.9V13h2V3z" />
-                </svg>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-card__title">BolBill</h3>
-          <p class="project-card__desc">Scaler × Wispr Flow &ldquo;India Runs on Voice&rdquo; finalist (built with
-            Dinesh S.). Voice-first billing, stock, and udhaar ledger for Indian kirana shops in Hindi, Marathi, and
-            Hinglish — custom offline rule-based parser, WhatsApp PDF receipts, and 150+ automated tests.</p>
-          <div class="project-card__tags">
-            <span>React</span><span>Vite</span><span>Tailwind</span><span>Express</span><span>Wispr Flow</span><span>Sarvam AI</span><span>Docker</span>
-          </div>
-          <div class="project-card__actions">
-            <a class="project-card__live" href="https://bol-bill-five.vercel.app" target="_blank" rel="noopener">View Live Demo →</a>
-            <a class="project-card__live project-card__live--muted" href="https://lnkd.in/p/dMdd3skj" target="_blank" rel="noopener">Hackathon Post →</a>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-card__header">
-            <div class="project-card__title-group">
-              <div class="project-card__icon">🌙</div>
-              <span class="project-card__badge">WeMakeDevs Hackathon</span>
-            </div>
-            <div class="project-card__links">
-              <a href="https://github.com/Omkar4140/WeMakeDev_demo" target="_blank" rel="noopener" aria-label="GitHub">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-                  <path
-                    d="M12 2A10 10 0 002 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z" />
-                </svg>
-              </a>
-              <a href="https://youtu.be/SdeJSH79vIg?si=wVDyEfbaRwg9ZSnV" target="_blank" rel="noopener" aria-label="YouTube demo">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+              <a href="https://youtu.be/SdeJSH79vIg?si=wVDyEfbaRwg9ZSnV" target="_blank" rel="noopener" aria-label="Tech Debt Night Crew YouTube demo">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
                 </svg>
               </a>
             </div>
           </div>
+          <span class="project-card__kicker">WeMakeDevs Hackathon</span>
           <h3 class="project-card__title">Tech Debt Night Crew</h3>
-          <p class="project-card__desc">Autonomous AI agents fixing SonarQube tech debt overnight with Tirion
-            (<code>qwen2.5:7b</code> via Ollama) and Omega. Attempted 12/12 issues across two runs and opened 6
-            verified PRs (#3–#8), all passing 31/31 Vitest tests and the Quality Gate.</p>
-          <div class="project-card__tags">
-            <span>TypeScript</span><span>Ollama (qwen2.5:7b)</span><span>Omega</span><span>Tirion</span><span>SonarQube</span><span>Vitest</span>
+          <p class="project-card__desc">
+            Autonomous AI agents fixing SonarQube tech debt overnight with Tirion (<code>qwen2.5:7b</code> via Ollama)
+            and Omega. Attempted 12/12 issues across two runs and opened 6 verified PRs (#3–#8), passing 31/31 Vitest
+            tests and the Quality Gate.
+          </p>
+          <div class="tag-list tag-list--subtle">
+            <span>TypeScript</span><span>Ollama</span><span>Omega</span><span>Tirion</span><span>SonarQube</span><span>Vitest</span>
           </div>
-          <div class="project-card__actions">
-            <a class="project-card__live" href="https://youtu.be/SdeJSH79vIg?si=wVDyEfbaRwg9ZSnV" target="_blank" rel="noopener">Watch Demo →</a>
-            <a class="project-card__live project-card__live--muted" href="https://lnkd.in/p/dDVrp7P5" target="_blank" rel="noopener">Hackathon Post →</a>
+          <div class="card-actions">
+            <a class="action-link action-link--primary" href="https://omkar4140.github.io/WeMakeDev_demo" target="_blank" rel="noopener">
+              Live Demo
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
+            <a class="action-link" href="https://youtu.be/SdeJSH79vIg?si=wVDyEfbaRwg9ZSnV" target="_blank" rel="noopener">Video</a>
+            <a class="action-link" href="https://lnkd.in/p/dDVrp7P5" target="_blank" rel="noopener">Post</a>
           </div>
-        </div>
+        </article>
 
-        <div class="project-card reveal">
+        <!-- 03 BolBill (2nd after featured) -->
+        <article class="project-card reveal">
           <div class="project-card__header">
-            <div class="project-card__icon">🤖</div>
+            <div class="project-card__identity">
+              <div class="icon-tile">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z" />
+                  <path d="M14 8H8M16 12H8M13 16H8" />
+                </svg>
+              </div>
+              <span class="card-index">03</span>
+            </div>
             <div class="project-card__links">
-              <a href="https://github.com/Omkar4140/research-agents-crewai" target="_blank" rel="noopener"
-                aria-label="GitHub">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-                  <path
-                    d="M12 2A10 10 0 002 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z" />
+              <a href="https://github.com/Omkar4140/BolBill" target="_blank" rel="noopener" aria-label="BolBill GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
                 </svg>
               </a>
-              <a href="https://research-agents-crewai-omkar-lokhande.streamlit.app" target="_blank" rel="noopener" aria-label="Live demo">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-                  <path d="M14 3v2H7.828l9.9 9.9-1.414 1.414-9.9-9.9V13H4V3h10zm5 16H5v2h14v-2z" />
-                  <path d="M19 3h-5v2h3.586l-9.9 9.9 1.414 1.414 9.9-9.9V13h2V3z" />
+              <a href="https://youtu.be/cvRpTpBNhF8?si=IgvK7gF_7YbBW_Yi" target="_blank" rel="noopener" aria-label="BolBill YouTube demo">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <span class="project-card__kicker project-card__kicker--signal">Finalist · Top ~500 Teams</span>
+          <h3 class="project-card__title">BolBill</h3>
+          <p class="project-card__desc">
+            Scaler × Wispr Flow &ldquo;India Runs on Voice&rdquo; finalist (built with Dinesh S.). Voice-first billing,
+            stock, and udhaar ledger for Indian kirana shops in Hindi, Marathi, and Hinglish — offline rule-based
+            parser, WhatsApp PDF receipts, and 150+ automated tests.
+          </p>
+          <div class="tag-list tag-list--subtle">
+            <span>React</span><span>Vite</span><span>Tailwind</span><span>Express</span><span>Wispr Flow</span><span>Sarvam AI</span><span>Docker</span>
+          </div>
+          <div class="card-actions">
+            <a class="action-link action-link--primary" href="https://bol-bill-five.vercel.app" target="_blank" rel="noopener">
+              Live Demo
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
+            <a class="action-link" href="https://youtu.be/cvRpTpBNhF8?si=IgvK7gF_7YbBW_Yi" target="_blank" rel="noopener">Video</a>
+            <a class="action-link" href="https://lnkd.in/p/dMdd3skj" target="_blank" rel="noopener">Post</a>
+          </div>
+        </article>
+
+        <!-- 04 Research Agent -->
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <div class="project-card__identity">
+              <div class="icon-tile">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="6" height="6" x="9" y="2" rx="1" />
+                  <rect width="6" height="6" x="2" y="16" rx="1" />
+                  <rect width="6" height="6" x="16" y="16" rx="1" />
+                  <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 8v4" />
+                </svg>
+              </div>
+              <span class="card-index">04</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://github.com/Omkar4140/research-agents-crewai" target="_blank" rel="noopener" aria-label="Research Agent GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                </svg>
+              </a>
+              <a href="https://research-agents-crewai-omkar-lokhande.streamlit.app" target="_blank" rel="noopener" aria-label="Research Agent live demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10" />
                 </svg>
               </a>
             </div>
           </div>
           <h3 class="project-card__title">Research Agent (CrewAI)</h3>
-          <p class="project-card__desc">3-agent sequential pipeline (Researcher → Analyst → Writer) with
-            Pydantic-validated outputs. Deployed on Streamlit Cloud using Llama-3.3-70B via Groq API.</p>
-          <div class="project-card__tags">
+          <p class="project-card__desc">
+            3-agent sequential pipeline (Researcher → Analyst → Writer) with Pydantic-validated outputs, deployed on
+            Streamlit Cloud using Llama-3.3-70B via Groq API.
+          </p>
+          <div class="tag-list tag-list--subtle">
             <span>CrewAI</span><span>Streamlit</span><span>Groq API</span><span>Llama-3.3-70B</span>
           </div>
-          <a class="project-card__live" href="https://research-agents-crewai-omkar-lokhande.streamlit.app" target="_blank" rel="noopener">View Live Demo →</a>
-        </div>
+          <div class="card-actions">
+            <a class="action-link action-link--primary" href="https://research-agents-crewai-omkar-lokhande.streamlit.app" target="_blank" rel="noopener">
+              Live Demo
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
+          </div>
+        </article>
 
-        <div class="project-card reveal">
+        <!-- 05 Traffic Violation Detection -->
+        <article class="project-card reveal">
           <div class="project-card__header">
-            <div class="project-card__icon">🚦</div>
+            <div class="project-card__identity">
+              <div class="icon-tile">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 12h10" />
+                </svg>
+              </div>
+              <span class="card-index">05</span>
+            </div>
             <div class="project-card__links">
-              <a href="https://github.com/Omkar4140/traffic_violation_hugging_face_v3" target="_blank" rel="noopener"
-                aria-label="GitHub">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-                  <path
-                    d="M12 2A10 10 0 002 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z" />
+              <a href="https://github.com/Omkar4140/traffic_violation_hugging_face_v3" target="_blank" rel="noopener" aria-label="Traffic Violation Detection GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
                 </svg>
               </a>
             </div>
           </div>
           <h3 class="project-card__title">Traffic Violation Detection</h3>
-          <p class="project-card__desc">Real-time multi-violation detector — helmet, red-light, speed, and license plate
-            OCR — using modular YOLOv8 pipelines served through Gradio.</p>
-          <div class="project-card__tags">
+          <p class="project-card__desc">
+            Real-time multi-violation detector — helmet, red-light, speed, and license plate OCR — using modular YOLOv8
+            pipelines served through Gradio.
+          </p>
+          <div class="tag-list tag-list--subtle">
             <span>YOLOv8</span><span>EasyOCR</span><span>OpenCV</span><span>Gradio</span>
           </div>
-        </div>
+          <div class="card-actions">
+            <a class="action-link" href="https://github.com/Omkar4140/traffic_violation_hugging_face_v3" target="_blank" rel="noopener">
+              GitHub Repo
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
+          </div>
+        </article>
 
-        <div class="project-card reveal">
+        <!-- 06 RAG Chatbot -->
+        <article class="project-card reveal">
           <div class="project-card__header">
-            <div class="project-card__icon">💬</div>
+            <div class="project-card__identity">
+              <div class="icon-tile">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                  <path d="M8 9h8M8 13h5" />
+                </svg>
+              </div>
+              <span class="card-index">06</span>
+            </div>
             <div class="project-card__links">
-              <a href="https://github.com/Omkar4140/RAG_Chatbot" target="_blank" rel="noopener" aria-label="GitHub">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-                  <path
-                    d="M12 2A10 10 0 002 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z" />
+              <a href="https://github.com/Omkar4140/RAG_Chatbot" target="_blank" rel="noopener" aria-label="RAG Chatbot GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
                 </svg>
               </a>
             </div>
           </div>
           <h3 class="project-card__title">RAG Chatbot</h3>
-          <p class="project-card__desc">Semantic Q&A chatbot with retrieval-augmented generation over uploaded PDFs.
-            Uses LangChain, FAISS for vector search, and OpenAI / Groq API for generation.</p>
-          <div class="project-card__tags">
+          <p class="project-card__desc">
+            Semantic Q&amp;A chatbot with retrieval-augmented generation over uploaded PDFs using LangChain, FAISS
+            vector search, and OpenAI / Groq APIs.
+          </p>
+          <div class="tag-list tag-list--subtle">
             <span>LangChain</span><span>FAISS</span><span>OpenAI API</span><span>Groq API</span>
           </div>
-        </div>
+          <div class="card-actions">
+            <a class="action-link" href="https://github.com/Omkar4140/RAG_Chatbot" target="_blank" rel="noopener">
+              GitHub Repo
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
+          </div>
+        </article>
 
-        <div class="project-card reveal">
+        <!-- 07 StoryForge -->
+        <article class="project-card reveal">
           <div class="project-card__header">
-            <div class="project-card__icon">🎬</div>
+            <div class="project-card__identity">
+              <div class="icon-tile">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="18" height="14" x="3" y="5" rx="2" />
+                  <path d="m10 9 5 3-5 3z" />
+                </svg>
+              </div>
+              <span class="card-index">07</span>
+            </div>
             <div class="project-card__links">
-              <a href="https://github.com/Omkar4140" target="_blank" rel="noopener" aria-label="GitHub">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-                  <path
-                    d="M12 2A10 10 0 002 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z" />
+              <a href="https://github.com/Omkar4140" target="_blank" rel="noopener" aria-label="StoryForge GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
                 </svg>
               </a>
             </div>
           </div>
           <h3 class="project-card__title">StoryForge</h3>
-          <p class="project-card__desc">AI video generation pipeline that transforms a topic into a narrated short video
-            with synchronized captions and voiceover, fully automated with MoviePy.</p>
-          <div class="project-card__tags">
+          <p class="project-card__desc">
+            AI video generation pipeline that transforms a topic into a narrated short video with synchronized captions
+            and voiceover, fully automated with MoviePy.
+          </p>
+          <div class="tag-list tag-list--subtle">
             <span>Groq API</span><span>Whisper</span><span>edge-tts</span><span>MoviePy</span>
           </div>
-        </div>
+          <div class="card-actions">
+            <a class="action-link" href="https://github.com/Omkar4140" target="_blank" rel="noopener">
+              GitHub Profile
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
+          </div>
+        </article>
 
       </div>
     </div>
@@ -605,91 +806,138 @@
   <!-- ═══════════════════ EDUCATION ═══════════════════ -->
   <section class="education section" id="education">
     <div class="container">
-      <div class="section-header reveal">
-        <div class="section-tag">[ Education ]</div>
-        <h2 class="section-heading">Academic <span class="accent">Background</span></h2>
+      <div class="section-header section-header--left reveal">
+        <div class="section-index">[ 06 / Education ]</div>
+        <h2 class="section-heading">Academic Background &amp; Credentials</h2>
       </div>
+
       <div class="edu__grid">
-        <div class="edu-card reveal">
-          <div class="edu-card__badge">M.Sc.</div>
-          <div class="edu-card__body">
-            <h3>M.Sc. Artificial Intelligence</h3>
-            <p class="edu-card__inst">B. K. Birla College, University of Mumbai</p>
-            <p class="edu-card__detail">Graduated Apr 2025 &nbsp;·&nbsp; <strong class="accent">CGPA: 9.27 /
-                10.00</strong></p>
+        <article class="edu-card reveal">
+          <div class="edu-card__meta">
+            <span class="pill">M.Sc.</span>
+            <span class="card-index">Apr 2025</span>
           </div>
-        </div>
-        <div class="edu-card reveal">
-          <div class="edu-card__badge">B.Sc.</div>
-          <div class="edu-card__body">
-            <h3>B.Sc. Information Technology</h3>
-            <p class="edu-card__inst">B. K. Birla College, University of Mumbai</p>
-            <p class="edu-card__detail">Graduated Apr 2023 &nbsp;·&nbsp; <strong class="accent">CGPA: 9.28 /
-                10.00</strong></p>
+          <h3>M.Sc. Artificial Intelligence</h3>
+          <p class="edu-card__inst">B. K. Birla College, University of Mumbai</p>
+          <p class="edu-card__cgpa">CGPA <strong>9.27</strong> / 10.00</p>
+        </article>
+
+        <article class="edu-card reveal">
+          <div class="edu-card__meta">
+            <span class="pill">B.Sc.</span>
+            <span class="card-index">Apr 2023</span>
           </div>
-        </div>
-      </div>
-      <div class="cert-section reveal">
-        <h3 class="cert-heading">Certifications</h3>
-        <div class="edu-card cert-card">
-          <div class="edu-card__badge cert-badge">Cert</div>
-          <div class="edu-card__body">
-            <h3>Deep Learning Certificate</h3>
-            <p class="edu-card__inst">Verified credentials &amp; coursework</p>
-            <a class="project-card__live" href="https://drive.google.com/drive/folders/1ddl4zcXoMiRbzT9n6bfxNQvz5o6HJjwM" target="_blank" rel="noopener">View Certificate →</a>
+          <h3>B.Sc. Information Technology</h3>
+          <p class="edu-card__inst">B. K. Birla College, University of Mumbai</p>
+          <p class="edu-card__cgpa">CGPA <strong>9.28</strong> / 10.00</p>
+        </article>
+
+        <article class="edu-card edu-card--cert reveal">
+          <div class="edu-card__cert-left">
+            <div class="icon-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </div>
+            <div>
+              <span class="card-index">Certification</span>
+              <h3>Deep Learning Certificate</h3>
+              <p class="edu-card__inst">Verified credentials &amp; coursework</p>
+            </div>
           </div>
-        </div>
+          <a class="btn btn--outline" href="https://drive.google.com/drive/folders/1ddl4zcXoMiRbzT9n6bfxNQvz5o6HJjwM" target="_blank" rel="noopener">
+            View Certificate
+            <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10" />
+            </svg>
+          </a>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- ═══════════════════ CONTACT ═══════════════════ -->
   <section class="contact section" id="contact">
-    <div class="container contact__inner">
-      <div class="section-header reveal">
-        <div class="section-tag">[ Let's Talk ]</div>
-        <h2 class="section-heading">Let's Build Something <span class="accent">Together</span></h2>
-        <p class="contact__sub">I'm open to full-time roles, freelance projects, and interesting collaborations in
-          AI/ML.</p>
+    <div class="container">
+      <div class="section-header section-header--left reveal">
+        <div class="section-index">[ 07 / Contact ]</div>
+        <h2 class="section-heading">Let's build something <span class="heading-accent">meaningful.</span></h2>
+        <p class="section-lead">Open to full-time AI/ML engineering roles, freelance systems work, and technical collaborations.</p>
       </div>
-      <div class="contact__cards reveal">
+
+      <div class="contact__grid reveal">
         <a class="contact-card" href="mailto:omkar.lokhande4140@gmail.com">
-          <div class="contact-card__icon">✉️</div>
-          <div class="contact-card__label">Email</div>
-          <div class="contact-card__value">omkar.lokhande4140@gmail.com</div>
+          <div class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+          </div>
+          <div class="contact-card__body">
+            <span class="contact-card__label">Email</span>
+            <span class="contact-card__value">omkar.lokhande4140@gmail.com</span>
+          </div>
         </a>
+
         <a class="contact-card" href="tel:+918879695702">
-          <div class="contact-card__icon">📞</div>
-          <div class="contact-card__label">Phone</div>
-          <div class="contact-card__value">+91-8879695702</div>
+          <div class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+          </div>
+          <div class="contact-card__body">
+            <span class="contact-card__label">Phone</span>
+            <span class="contact-card__value">+91-8879695702</span>
+          </div>
         </a>
+
         <a class="contact-card" href="https://www.linkedin.com/in/omkar-l" target="_blank" rel="noopener">
-          <div class="contact-card__icon">💼</div>
-          <div class="contact-card__label">LinkedIn</div>
-          <div class="contact-card__value">linkedin.com/in/omkar-l</div>
+          <div class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+          </div>
+          <div class="contact-card__body">
+            <span class="contact-card__label">LinkedIn</span>
+            <span class="contact-card__value">linkedin.com/in/omkar-l</span>
+          </div>
         </a>
+
         <a class="contact-card" href="https://github.com/Omkar4140" target="_blank" rel="noopener">
-          <div class="contact-card__icon">🐙</div>
-          <div class="contact-card__label">GitHub</div>
-          <div class="contact-card__value">github.com/Omkar4140</div>
+          <div class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+            </svg>
+          </div>
+          <div class="contact-card__body">
+            <span class="contact-card__label">GitHub</span>
+            <span class="contact-card__value">github.com/Omkar4140</span>
+          </div>
         </a>
+
         <a class="contact-card" href="https://x.com/Omkar4140" target="_blank" rel="noopener">
-          <div class="contact-card__icon">
+          <div class="icon-tile">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
             </svg>
           </div>
-          <div class="contact-card__label">X</div>
-          <div class="contact-card__value">@Omkar4140</div>
+          <div class="contact-card__body">
+            <span class="contact-card__label">X</span>
+            <span class="contact-card__value">@Omkar4140</span>
+          </div>
         </a>
+
         <a class="contact-card" href="https://www.instagram.com/lokhande_4141" target="_blank" rel="noopener">
-          <div class="contact-card__icon">
+          <div class="icon-tile">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
             </svg>
           </div>
-          <div class="contact-card__label">Instagram</div>
-          <div class="contact-card__value">@lokhande_4141</div>
+          <div class="contact-card__body">
+            <span class="contact-card__label">Instagram</span>
+            <span class="contact-card__value">@lokhande_4141</span>
+          </div>
         </a>
       </div>
     </div>
@@ -698,14 +946,26 @@
   <!-- ═══════════════════ FOOTER ═══════════════════ -->
   <footer class="footer">
     <div class="container footer__inner">
-      <div class="footer__logo">OL<span class="accent">.</span></div>
-      <p class="footer__copy">© 2026 Omkar Lokhande · AI/ML Engineer · Mumbai, India</p>
+      <div class="footer__brand">
+        <span class="footer__logo">OL<span class="signal">.</span></span>
+        <span class="footer__copy">© 2026 Omkar Lokhande · AI/ML Engineer · Mumbai, India</span>
+      </div>
       <div class="footer__socials">
-        <a href="https://www.linkedin.com/in/omkar-l" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
-        <a href="https://github.com/Omkar4140" target="_blank" rel="noopener" aria-label="GitHub">gh</a>
-        <a href="https://x.com/Omkar4140" target="_blank" rel="noopener" aria-label="X">𝕏</a>
-        <a href="https://www.instagram.com/lokhande_4141" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
-        <a href="mailto:omkar.lokhande4140@gmail.com" aria-label="Email">✉</a>
+        <a href="https://www.linkedin.com/in/omkar-l" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" /></svg>
+        </a>
+        <a href="https://github.com/Omkar4140" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" /></svg>
+        </a>
+        <a href="https://x.com/Omkar4140" target="_blank" rel="noopener" aria-label="X">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></svg>
+        </a>
+        <a href="https://www.instagram.com/lokhande_4141" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" /></svg>
+        </a>
+        <a href="mailto:omkar.lokhande4140@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
+        </a>
       </div>
     </div>
   </footer>
