@@ -25,6 +25,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#hackathons">Hackathons</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -325,6 +326,69 @@
     </div>
   </section>
 
+  <!-- ═══════════════════ HACKATHONS ═══════════════════ -->
+  <section class="hackathons section" id="hackathons">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">[ Hackathons &amp; Recognition ]</div>
+        <h2 class="section-heading">Recent <span class="accent">Hackathons</span></h2>
+        <p>Shipping voice-first products and autonomous AI agents under real-world hackathon constraints.</p>
+      </div>
+
+      <div class="hackathons__grid">
+        <article class="hackathon-card reveal">
+          <div class="hackathon-card__top">
+            <span class="hackathon-card__badge hackathon-card__badge--gold">🏆 Finalist · Top ~500 Teams</span>
+            <span class="hackathon-card__event">Scaler × Wispr Flow · Build for Bharat</span>
+          </div>
+          <h3 class="hackathon-card__title">India Runs on Voice — BolBill</h3>
+          <p class="hackathon-card__desc">Selected among ~500 finalist teams for the in-person Bangalore finale. Built
+            together with Dinesh S. to help kirana owners bill, track stock, and manage udhaar entirely by voice in
+            Hindi, Marathi, or Hinglish — no typing or API keys required to run.</p>
+          <div class="hackathon-card__stats">
+            <div class="mini-stat"><strong>~500</strong><span>Finalist Teams</span></div>
+            <div class="mini-stat"><strong>150+</strong><span>Automated Tests</span></div>
+            <div class="mini-stat"><strong>3</strong><span>Languages (HI/MR/En)</span></div>
+          </div>
+          <ul class="hackathon-card__bullets">
+            <li>Custom rule-based Hindi/Marathi parser at the core with browser Speech API, Wispr Flow dictation, and optional Sarvam AI / Groq upgrades.</li>
+            <li>Hands-free corrections (<em>&ldquo;nahi, teen kilo&rdquo;</em>, <em>&ldquo;tel hata do&rdquo;</em>), auto stock updates, WhatsApp receipt link with Save-as-PDF, and udhaar tracking.</li>
+          </ul>
+          <div class="project-card__actions">
+            <a class="project-card__live" href="https://lnkd.in/p/dMdd3skj" target="_blank" rel="noopener">Read Post on LinkedIn →</a>
+            <a class="project-card__live project-card__live--muted" href="https://bol-bill-five.vercel.app" target="_blank" rel="noopener">Live App →</a>
+            <a class="project-card__live project-card__live--muted" href="https://github.com/Omkar4140/BolBill" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </article>
+
+        <article class="hackathon-card reveal">
+          <div class="hackathon-card__top">
+            <span class="hackathon-card__badge">🌙 Autonomous AI Agents</span>
+            <span class="hackathon-card__event">WeMakeDevs Night Shift Hackathon</span>
+          </div>
+          <h3 class="hackathon-card__title">Tech Debt Night Crew</h3>
+          <p class="hackathon-card__desc">Built an autonomous overnight agent crew that picks up open SonarQube
+            issues and lets <strong>Tirion</strong> (running <code>qwen2.5:7b</code> locally via Ollama), orchestrated
+            by <strong>Omega</strong>, propose minimal single-line fixes in fail-on-ask mode.</p>
+          <div class="hackathon-card__stats">
+            <div class="mini-stat"><strong>12/12</strong><span>Issues Attempted</span></div>
+            <div class="mini-stat"><strong>6 PRs</strong><span>Verified (#3–#8)</span></div>
+            <div class="mini-stat"><strong>31/31</strong><span>Vitest Passing</span></div>
+          </div>
+          <ul class="hackathon-card__bullets">
+            <li>Opens a PR only after tests and the SonarQube Quality Gate both pass — layered on top of already-merged PR #2.</li>
+            <li>Fixed real tech debt across two overnight runs, including a critical missing <code>.sort()</code> comparator fix.</li>
+          </ul>
+          <div class="project-card__actions">
+            <a class="project-card__live" href="https://lnkd.in/p/dDVrp7P5" target="_blank" rel="noopener">Read Post on LinkedIn →</a>
+            <a class="project-card__live project-card__live--muted" href="https://youtu.be/SdeJSH79vIg?si=wVDyEfbaRwg9ZSnV" target="_blank" rel="noopener">Watch Demo →</a>
+            <a class="project-card__live project-card__live--muted" href="https://github.com/Omkar4140/WeMakeDev_demo" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- ═══════════════════ PROJECTS ═══════════════════ -->
   <section class="projects section" id="projects">
     <div class="container">
@@ -339,7 +403,7 @@
           <div class="project-card__header">
             <div class="project-card__title-group">
               <div class="project-card__icon">🗣️</div>
-              <span class="project-card__badge">Featured · Live</span>
+              <span class="project-card__badge">Featured · Live · Phase 4 Evaluated</span>
             </div>
             <div class="project-card__links">
               <a href="https://github.com/omkar-ai-02/Hisaab_app" target="_blank" rel="noopener" aria-label="GitHub">
@@ -357,11 +421,20 @@
             </div>
           </div>
           <h3 class="project-card__title">Hisaab (हिसाब) — Voice-First Wage Ledger &amp; Rights Assistant</h3>
-          <p class="project-card__desc">Voice-first wage ledger and rights assistant built for India's informal workers
-            — domestic helpers, construction labourers, drivers, and street vendors. Lets users log wages, query dues,
-            and generate dispute notices entirely by voice in Hindi, Marathi, or Hinglish.</p>
+          <p class="project-card__desc">Built for India's 450M informal workers — domestic helpers, construction
+            labourers, drivers, and street vendors. Lets users log wages, query dues, check minimum-wage rules &amp;
+            welfare schemes, and generate dispute notices entirely by voice in Hindi, Marathi, or Hinglish. Deployed
+            with a React PWA on Vercel, FastAPI on Render, LiveKit Cloud voice agent (RLS-enforced via user JWT — no
+            service key on the agent), and Supabase (<code>ap-south-1</code>, Postgres + <code>pgvector</code>) with
+            hard-gated draft/confirm SQL RPCs and cached greetings for ~₹0/mo MVP cost.</p>
+          <div class="project-card__metrics">
+            <div class="mini-stat"><strong>98% / 93%</strong><span>Tool / Field Acc (sarvam-105b, 54 utterances)</span></div>
+            <div class="mini-stat"><strong>209ms</strong><span>p50 LLM Latency (374ms p95)</span></div>
+            <div class="mini-stat"><strong>86% / 100%</strong><span>Scheme RAG Hit@1 / Hit@3 (N=40)</span></div>
+            <div class="mini-stat"><strong>100%</strong><span>Rules (30/30) &amp; Refusal (5/5) · 5.63ms</span></div>
+          </div>
           <div class="project-card__tags">
-            <span>LiveKit Cloud</span><span>FastAPI</span><span>React PWA</span><span>Supabase</span><span>Sarvam AI</span><span>OpenRouter</span>
+            <span>LiveKit Cloud</span><span>Sarvam AI</span><span>FastAPI</span><span>React PWA</span><span>Supabase pgvector</span><span>Groq</span><span>Scheme RAG</span><span>Docker</span>
           </div>
           <div class="project-card__actions">
             <a class="project-card__live" href="https://hisaab-ai-omkar.vercel.app" target="_blank" rel="noopener">View Live Demo →</a>
@@ -371,7 +444,10 @@
 
         <div class="project-card reveal">
           <div class="project-card__header">
-            <div class="project-card__icon">🧾</div>
+            <div class="project-card__title-group">
+              <div class="project-card__icon">🧾</div>
+              <span class="project-card__badge project-card__badge--gold">Finalist · ~500 Teams</span>
+            </div>
             <div class="project-card__links">
               <a href="https://github.com/Omkar4140/BolBill" target="_blank" rel="noopener" aria-label="GitHub">
                 <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
@@ -388,17 +464,24 @@
             </div>
           </div>
           <h3 class="project-card__title">BolBill</h3>
-          <p class="project-card__desc">Voice-first billing, stock, and udhaar ledger web app for Indian kirana shops.
-            Works in Hindi, Marathi, and Hinglish with an offline rule-based parser, Web Speech API, and optional Sarvam AI upgrades.</p>
+          <p class="project-card__desc">Scaler × Wispr Flow &ldquo;India Runs on Voice&rdquo; finalist (built with
+            Dinesh S.). Voice-first billing, stock, and udhaar ledger for Indian kirana shops in Hindi, Marathi, and
+            Hinglish — custom offline rule-based parser, WhatsApp PDF receipts, and 150+ automated tests.</p>
           <div class="project-card__tags">
-            <span>JavaScript</span><span>Web Speech API</span><span>Sarvam AI</span><span>Express</span><span>Docker</span>
+            <span>React</span><span>Vite</span><span>Tailwind</span><span>Express</span><span>Wispr Flow</span><span>Sarvam AI</span><span>Docker</span>
           </div>
-          <a class="project-card__live" href="https://bol-bill-five.vercel.app" target="_blank" rel="noopener">View Live Demo →</a>
+          <div class="project-card__actions">
+            <a class="project-card__live" href="https://bol-bill-five.vercel.app" target="_blank" rel="noopener">View Live Demo →</a>
+            <a class="project-card__live project-card__live--muted" href="https://lnkd.in/p/dMdd3skj" target="_blank" rel="noopener">Hackathon Post →</a>
+          </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card__header">
-            <div class="project-card__icon">🌙</div>
+            <div class="project-card__title-group">
+              <div class="project-card__icon">🌙</div>
+              <span class="project-card__badge">WeMakeDevs Hackathon</span>
+            </div>
             <div class="project-card__links">
               <a href="https://github.com/Omkar4140/WeMakeDev_demo" target="_blank" rel="noopener" aria-label="GitHub">
                 <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
@@ -414,12 +497,16 @@
             </div>
           </div>
           <h3 class="project-card__title">Tech Debt Night Crew</h3>
-          <p class="project-card__desc">WeMakeDev Night Shift Hackathon — autonomous AI agents that fix SonarQube tech
-            debt overnight, built with Tirion, orchestrated by Omega, and verified by Vitest &amp; SonarQube Cloud.</p>
+          <p class="project-card__desc">Autonomous AI agents fixing SonarQube tech debt overnight with Tirion
+            (<code>qwen2.5:7b</code> via Ollama) and Omega. Attempted 12/12 issues across two runs and opened 6
+            verified PRs (#3–#8), all passing 31/31 Vitest tests and the Quality Gate.</p>
           <div class="project-card__tags">
-            <span>TypeScript</span><span>AI Agents</span><span>Omega</span><span>Tirion</span><span>SonarQube</span><span>Vitest</span>
+            <span>TypeScript</span><span>Ollama (qwen2.5:7b)</span><span>Omega</span><span>Tirion</span><span>SonarQube</span><span>Vitest</span>
           </div>
-          <a class="project-card__live" href="https://youtu.be/SdeJSH79vIg?si=wVDyEfbaRwg9ZSnV" target="_blank" rel="noopener">Watch Demo on YouTube →</a>
+          <div class="project-card__actions">
+            <a class="project-card__live" href="https://youtu.be/SdeJSH79vIg?si=wVDyEfbaRwg9ZSnV" target="_blank" rel="noopener">Watch Demo →</a>
+            <a class="project-card__live project-card__live--muted" href="https://lnkd.in/p/dDVrp7P5" target="_blank" rel="noopener">Hackathon Post →</a>
+          </div>
         </div>
 
         <div class="project-card reveal">
